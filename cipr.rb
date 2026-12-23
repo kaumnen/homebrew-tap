@@ -5,21 +5,21 @@
 class Cipr < Formula
   desc "Retrieve IP ranges from cloud providers and services"
   homepage "https://github.com/kaumnen/cipr"
-  version "0.22.0"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kaumnen/cipr/releases/download/v0.22.0/cipr_darwin_amd64.tar.gz"
-      sha256 "8b0d883e21330b737c6d8e4ddb063d36e338ea62cd775c7b90ffa4dc0e928649"
+      url "https://github.com/kaumnen/cipr/releases/download/v0.23.0/cipr_darwin_amd64.tar.gz"
+      sha256 "69115ddd67d7f5456516f101096e6559aedf791260382494141c56fb128c3a90"
 
       define_method(:install) do
         bin.install "cipr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kaumnen/cipr/releases/download/v0.22.0/cipr_darwin_arm64.tar.gz"
-      sha256 "4852ed0065f72993e444569fa0c79b1ca2175352e5db7fe9c654c2718fbca430"
+      url "https://github.com/kaumnen/cipr/releases/download/v0.23.0/cipr_darwin_arm64.tar.gz"
+      sha256 "d69b58382c07d75f3737c3512790ef6c5d6475efde54af5371efbd50850be983"
 
       define_method(:install) do
         bin.install "cipr"
@@ -29,15 +29,15 @@ class Cipr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaumnen/cipr/releases/download/v0.22.0/cipr_linux_amd64.tar.gz"
-      sha256 "e12d5d8af5ea0044d5082ced6dbedb5c6b58e39ab66eb3a2825991d0a922ebde"
+      url "https://github.com/kaumnen/cipr/releases/download/v0.23.0/cipr_linux_amd64.tar.gz"
+      sha256 "c0a59905e600144b303cb9fc3b66c856f75f33b0a8d9b589780a28c2df8fbe16"
       define_method(:install) do
         bin.install "cipr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaumnen/cipr/releases/download/v0.22.0/cipr_linux_arm64.tar.gz"
-      sha256 "9373514d287aae06cd496649b0c29d804833beb17f04acd2c5ccb153e75a5897"
+      url "https://github.com/kaumnen/cipr/releases/download/v0.23.0/cipr_linux_arm64.tar.gz"
+      sha256 "e91748af7c16a456267876dcfcc6d6eed5e5efaee326351a11d5513ef7495444"
       define_method(:install) do
         bin.install "cipr"
       end

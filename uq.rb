@@ -5,25 +5,25 @@
 class Uq < Formula
   desc "Extremely fast processor for YAML, JSON, XML, TOML and more"
   homepage "https://github.com/kaumnen/uq"
-  version "0.3.3"
+  version "0.4.0"
   license all_of: ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "MPL-2.0"]
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/kaumnen/uq/releases/download/v0.3.3/uq_darwin_arm64.tar.gz"
-      sha256 "425efc33af5b25ffa90830e6bf2b645972060c8d1ef90eeca35a367de906ab45"
+      url "https://github.com/kaumnen/uq/releases/download/v0.4.0/uq_darwin_arm64.tar.gz"
+      sha256 "e97e6fd5ca1789551cad0cd1a6cc3d364a6b19d17cf540fb23cec3d82b22a3c2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kaumnen/uq/releases/download/v0.3.3/uq_linux_amd64.tar.gz"
-      sha256 "c6945acbe07a83d55a2251fd5d8f4fa16139fc8535965b40516f42fd0581690a"
+      url "https://github.com/kaumnen/uq/releases/download/v0.4.0/uq_linux_amd64.tar.gz"
+      sha256 "07df38227e0184882fd6d4b6d2d37190a13f41f5ad07c98d59f5d5278314276b"
     end
     on_arm do
-      url "https://github.com/kaumnen/uq/releases/download/v0.3.3/uq_linux_arm64.tar.gz"
-      sha256 "ea224d8c9a4d1e5648ac4f873f7a85ca0b84be54a4d416b7ddba89b76299e99a"
+      url "https://github.com/kaumnen/uq/releases/download/v0.4.0/uq_linux_arm64.tar.gz"
+      sha256 "0f9b64b50e2134435422ac1a4120ec4c52f531bf0bb22eb5ba0279cabd1cbd26"
     end
   end
 
